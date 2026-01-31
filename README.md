@@ -90,16 +90,3 @@ lib/ - Redux store and feature slices
 │   └── features/ - Redux slices for cart, product, address, rating
 prisma/ - Database schema and migrations
 assets/ - Static assets
-```
-
----
-
-## 🤝 Contributing <a name="-contributing"></a>
-
-We welcome contributions! Please see our [CONTRIBUTING.md](./CONTRIBUTING.md) for more details on how to get started.
-
----
-
-## Acknowledgments
-
-This project was originally forked from GoCart and rebranded as ShopEasy. Special thanks to the original contributors of the GoCart project.
